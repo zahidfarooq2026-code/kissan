@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --forest: #173D2B;
+  --dark-green: #102B20;
+  --ivory: #F8F5ED;
+  --saffron: #C99A35;
+  --olive: #7C8660;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-forest font-body antialiased;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-forest text-ivory px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:bg-saffron hover:text-forest disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-forest text-forest px-6 py-3 text-sm font-medium tracking-wide uppercase transition-all duration-300 hover:bg-forest hover:text-ivory disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 bg-saffron text-forest px-6 py-3 text-sm font-semibold tracking-wide uppercase transition-all duration-300 hover:bg-forest hover:text-ivory disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .input-field {
+    @apply w-full border border-forest/20 bg-white px-4 py-3 text-sm text-forest placeholder-forest/40 focus:outline-none focus:border-saffron transition-colors;
+  }
+  .label-text {
+    @apply block text-xs font-medium uppercase tracking-wider text-forest/70 mb-1.5;
+  }
+  .section-title {
+    @apply font-display text-3xl md:text-4xl font-semibold text-forest;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-saffron;
+  }
+  .card {
+    @apply bg-white border border-forest/10 transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+}
+
+::selection {
+  background: #C99A35;
+  color: #102B20;
+}

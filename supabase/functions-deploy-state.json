@@ -1,0 +1,9 @@
+{
+  "projectId": "74009624",
+  "functions": {
+    "razorpay-checkout": {
+      "hasChanged": false,
+      "hash": "47aa19156cb8010b1aa0ee1037030c6764bc74afa3481b9005c4a54667f736b3"
+    }
+  }
+}

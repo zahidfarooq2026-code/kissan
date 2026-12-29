@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#173D2B"/>
+  <path d="M8 46 L22 24 L30 36 L38 18 L56 46 Z" fill="#C99A35"/>
+  <path d="M8 46 L22 24 L30 36 L26 46 Z" fill="#F8F5ED" opacity="0.85"/>
+  <text x="32" y="58" font-family="Georgia, serif" font-size="9" fill="#F8F5ED" text-anchor="middle" font-weight="bold">KASSAN</text>
+</svg>

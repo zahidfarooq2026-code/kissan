@@ -1,0 +1,4 @@
+project_id = "kassan-dry-fruit"
+
+[functions.razorpay-checkout]
+verify_jwt = true
